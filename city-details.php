@@ -132,13 +132,7 @@
           <tr class="CityDataPointRow">
             <td class="CityData CityDataDesc">Professional Sports Teams</td>
             <td class="CityData">
-              <div class="CityDataPointOfMany"><a href="http://www.seahawks.com/" target="_blank">Seattle Seahawks</a> (men's football)</div>
-              <div class="CityDataPointOfMany"><a href="https://www.mlb.com/mariners" target="_blank">Seattle Mariners</a> (men's baseball)</div>
-              <div class="CityDataPointOfMany"><a href="https://www.soundersfc.com/" target="_blank">Seattle Sounders FC</a> (men's soccer)</div>
-              <div class="CityDataPointOfMany"><a href="https://www.nhl.com/kraken" target="_blank">Seattle Kraken</a> (men's hockey)</div>
-              <div class="CityDataPointOfMany"><a href="http://storm.wnba.com/" target="_blank">Seattle Storm</a> (women's basketball)</div>
-              <div class="CityDataPointOfMany"><a href="https://www.reignfc.com/" target="_blank">Seattle Reign FC</a> (women's soccer)</div>
-              <div class="CityDataPointOfMany"><a href="https://www.thepwhl.com/en/teams/seattle-torrent" target="_blank">Seattle Torrent</a> (women's hockey)</div>
+              <div class="CityDataPointOfMany"><a href="seattle-sports" target="_blank">List of Professional Sports Teams</a></div>
             </td>
           </tr>
           <?php cityAttractionTableQuery($city, 'Major League Sports Venue'); ?>
