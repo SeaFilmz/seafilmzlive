@@ -176,11 +176,11 @@
         }
         .Basketball{
           color: white;
-          background-color: blue;
+          background-color: #006633;
         }
         .Football{
           color: white;
-          background-color: #296700
+          background-color: #002244
         }
         .Golf{
           color: white;
