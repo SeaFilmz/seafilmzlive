@@ -153,6 +153,8 @@
         peopleCityBornByJobCount("$city", $job);
       ?>
 
+      <div class="DataVizNote"><strong>Note:</strong> These numbers represent the athletes currently included in the SeaFilmz database and may change as additional athletes are added.</div>
+
     </main>
 
 		<style>
