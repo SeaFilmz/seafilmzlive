@@ -17,13 +17,12 @@
 ?>
 
 <?php
-  function sportsTeamsPortlandQuery() {
+  function sportsTeamsPortlandQuery($city) {
     global $newConnection;
 
     // 2. Perform database query
     $query = $newConnection->prepare("SELECT * FROM `sports_teams` WHERE team_name LIKE ?");
 
-    $city = "Portland%";
 		$query->bind_param("s", $city);
     $query->execute();
 
