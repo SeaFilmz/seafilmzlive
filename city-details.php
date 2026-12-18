@@ -162,6 +162,9 @@
           <tr class="CityDataPointRow">
             <td class="CityData CityDataDesc">Professional Sports Teams</td>
             <td class="CityData">
+              <div class="CityDataPointOfMany"><a href="portland-oregon-sports" target="_blank">List of Professional Sports Teams</a></div>
+            </td>
+            <td class="CityData">
               <div class="CityDataPointOfMany"><a href="https://www.nba.com/blazers/" target="_blank">Portland Trail Blazers</a> (men's basketball)</div>
               <div class="CityDataPointOfMany"><a href="https://www.timbers.com/" target="_blank">Portland Timbers</a> (men's soccer)</div>
               <div class="CityDataPointOfMany"><a href="https://www.thorns.com/" target="_blank">Portland Thorns FC</a> (women's soccer)</div>
