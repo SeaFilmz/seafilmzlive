@@ -1,11 +1,10 @@
 <?php
-  function sportsTeamsSeattleQuery() {
+  function sportsTeamsSeattleQuery($city) {
     global $newConnection;
 
     // 2. Perform database query
     $query = $newConnection->prepare("SELECT * FROM `sports_teams` WHERE team_name LIKE ?");
 
-    $city = "Seattle%";
 		$query->bind_param("s", $city);
     $query->execute();
 
