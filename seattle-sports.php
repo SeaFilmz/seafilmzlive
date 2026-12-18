@@ -5,7 +5,7 @@
   // 3. Use returned data (if any)
     $title = "Sports - SeaFilmz";
     $mDesc = "Sports Teams in Seattle, Washington";
-    $ogTitle = "Sports - SeaFilmz";
+    $ogTitle = "Seattle Sports - SeaFilmz";
     $ogURL = 'https://seafilmz.com/sports';
     $schemaType = 'CollectionPage';
     $body = "MainBody";
