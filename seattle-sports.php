@@ -18,7 +18,7 @@
 <?php
 	require_once 'queryfunctions/sports-functions.php';
 
-  $results = sportsTeamsSeattleQuery("Seattle%");
+  $results = sportsTeamsCityQuery("Seattle%");
 
 	if ($results) {
     while ($sportsTeams = mysqli_fetch_assoc($results)) {
